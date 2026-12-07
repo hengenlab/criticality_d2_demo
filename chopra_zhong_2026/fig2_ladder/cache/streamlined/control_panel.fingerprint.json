@@ -1,0 +1,51 @@
+{
+  "NEURAL_METRICS": [
+    "d2",
+    "Mean_RSU_FR",
+    "Mean_CV_120s",
+    "Mean_CV2_120s",
+    "Mean_LV_120s",
+    "Mean_LVR_120s",
+    "lz_complexity_15ms",
+    "Mean_fano_100ms",
+    "Mean_fano_200ms",
+    "Mean_min_ISI",
+    "Mean_max_ISI",
+    "Mean_median_ISI",
+    "Mean_mode_ISI",
+    "Mean_std_ISI",
+    "delta_power_norm",
+    "theta_power_norm",
+    "alpha_power_norm",
+    "Mean_gamma_alpha",
+    "Mean_gamma_beta",
+    "DLC_movement_sum",
+    "Wake_prop"
+  ],
+  "N_PERM": 200000,
+  "RNG_SEED": 2026,
+  "null": "shared_perm_200k",
+  "manifold_outcomes": [
+    "area_all",
+    "area_tw",
+    "ratio"
+  ],
+  "animals": [
+    "RCC00040",
+    "RCC00041",
+    "RCC00042",
+    "RCC00045",
+    "RCC00052",
+    "RCC00058",
+    "RCC00059",
+    "RCC00083",
+    "RCC00094",
+    "RCC00095",
+    "RCC00098",
+    "RCC00100",
+    "RCC00102",
+    "RCC00105",
+    "RCC00106",
+    "RCC00108"
+  ]
+}

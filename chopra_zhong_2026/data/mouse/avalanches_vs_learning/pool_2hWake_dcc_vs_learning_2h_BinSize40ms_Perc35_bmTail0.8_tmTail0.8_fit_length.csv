@@ -1,0 +1,134 @@
+measure,outcome,n,rho,p,expected_direction,label
+d2,Agreement with d2,18.0,1.0,0.0,True,"d₂ (paper: AR 10, 15 ms)"
+d2,Prey-capture learning PC1 (Fig 1H),13.0,-0.8626373626373626,0.000285,True,"d₂ (paper: AR 10, 15 ms)"
+d2,Day-1 median capture time (Fig 1G),13.0,0.6373626373626374,0.021905,True,"d₂ (paper: AR 10, 15 ms)"
+d2,Ladder early learning PC1 (Fig 2D),16.0,-0.7823529411764706,0.00056,True,"d₂ (paper: AR 10, 15 ms)"
+d2,Ladder late learning PC1 (Fig 2G),16.0,-0.5588235294117647,0.027105,True,"d₂ (paper: AR 10, 15 ms)"
+d2,ALL/TW manifold ratio r (Fig 2J),16.0,-0.7494639173441974,0.0008308494008081656,True,"d₂ (paper: AR 10, 15 ms)"
+size_fit_decades,Agreement with d2,18.0,-0.5294117647058824,0.02563,True,"Size power-law fit length,
+2 h wake pools"
+size_fit_decades,Prey-capture learning PC1 (Fig 1H),13.0,0.43956043956043955,0.135665,True,"Size power-law fit length,
+2 h wake pools"
+size_fit_decades,Day-1 median capture time (Fig 1G),13.0,-0.6318681318681317,0.02339,True,"Size power-law fit length,
+2 h wake pools"
+size_fit_decades,Ladder early learning PC1 (Fig 2D),16.0,0.5176470588235293,0.04285,True,"Size power-law fit length,
+2 h wake pools"
+size_fit_decades,Ladder late learning PC1 (Fig 2G),16.0,0.5,0.05139,True,"Size power-law fit length,
+2 h wake pools"
+size_fit_decades,ALL/TW manifold ratio r (Fig 2J),16.0,0.4725159577518368,0.0645693034649752,True,"Size power-law fit length,
+2 h wake pools"
+duration_fit_decades,Agreement with d2,18.0,-0.406814716061719,0.095755,True,"Duration power-law fit length,
+2 h wake pools"
+duration_fit_decades,Prey-capture learning PC1 (Fig 1H),13.0,0.31361790329201583,0.292375,True,"Duration power-law fit length,
+2 h wake pools"
+duration_fit_decades,Day-1 median capture time (Fig 1G),13.0,-0.5337006424443076,0.06332,True,"Duration power-law fit length,
+2 h wake pools"
+duration_fit_decades,Ladder early learning PC1 (Fig 2D),16.0,0.3664460153215245,0.162595,True,"Duration power-law fit length,
+2 h wake pools"
+duration_fit_decades,Ladder late learning PC1 (Fig 2G),16.0,0.7579104332955225,0.000945,True,"Duration power-law fit length,
+2 h wake pools"
+duration_fit_decades,ALL/TW manifold ratio r (Fig 2J),16.0,0.6562104030131842,0.005767879798203798,True,"Duration power-law fit length,
+2 h wake pools"
+wake_sleep_size_fit_decades,Agreement with d2,18.0,-0.7361900826193035,0.000665,True,"Size power-law fit length,
+2 h wake + sleep"
+wake_sleep_size_fit_decades,Prey-capture learning PC1 (Fig 1H),13.0,0.7702895870330213,0.00281,True,"Size power-law fit length,
+2 h wake + sleep"
+wake_sleep_size_fit_decades,Day-1 median capture time (Fig 1G),13.0,-0.6877585598509118,0.011295,True,"Size power-law fit length,
+2 h wake + sleep"
+wake_sleep_size_fit_decades,Ladder early learning PC1 (Fig 2D),16.0,0.7382352941176471,0.00178,True,"Size power-law fit length,
+2 h wake + sleep"
+wake_sleep_size_fit_decades,Ladder late learning PC1 (Fig 2G),16.0,0.2088235294117647,0.4391,True,"Size power-law fit length,
+2 h wake + sleep"
+wake_sleep_size_fit_decades,ALL/TW manifold ratio r (Fig 2J),16.0,0.23778410796021193,0.3751866366503095,True,"Size power-law fit length,
+2 h wake + sleep"
+wake_sleep_duration_fit_decades,Agreement with d2,18.0,-0.7048503611971104,0.001405,True,"Duration power-law fit length,
+2 h wake + sleep"
+wake_sleep_duration_fit_decades,Prey-capture learning PC1 (Fig 1H),13.0,0.7692307692307693,0.00304,True,"Duration power-law fit length,
+2 h wake + sleep"
+wake_sleep_duration_fit_decades,Day-1 median capture time (Fig 1G),13.0,-0.7857142857142857,0.00225,True,"Duration power-law fit length,
+2 h wake + sleep"
+wake_sleep_duration_fit_decades,Ladder early learning PC1 (Fig 2D),16.0,0.5705882352941177,0.023425,True,"Duration power-law fit length,
+2 h wake + sleep"
+wake_sleep_duration_fit_decades,Ladder late learning PC1 (Fig 2G),16.0,0.10588235294117648,0.69879,True,"Duration power-law fit length,
+2 h wake + sleep"
+wake_sleep_duration_fit_decades,ALL/TW manifold ratio r (Fig 2J),16.0,0.14833603269040008,0.583512105601599,True,"Duration power-law fit length,
+2 h wake + sleep"
+dcc_wake,Agreement with d2,18.0,-0.13519091847265222,0.59247,False,"DCC, 2 h wake pools"
+dcc_wake,Prey-capture learning PC1 (Fig 1H),13.0,0.19780219780219782,0.517305,False,"DCC, 2 h wake pools"
+dcc_wake,Day-1 median capture time (Fig 1G),13.0,-0.2582417582417582,0.39466,False,"DCC, 2 h wake pools"
+dcc_wake,Ladder early learning PC1 (Fig 2D),16.0,0.07647058823529412,0.780235,False,"DCC, 2 h wake pools"
+dcc_wake,Ladder late learning PC1 (Fig 2G),16.0,-0.4382352941176471,0.09156,True,"DCC, 2 h wake pools"
+dcc_wake,ALL/TW manifold ratio r (Fig 2J),16.0,-0.32603870973905313,0.21780418389767456,True,"DCC, 2 h wake pools"
+dcc_wake_sleep,Agreement with d2,18.0,-0.05056759545923632,0.84357,False,"DCC, 2 h wake + sleep"
+dcc_wake_sleep,Prey-capture learning PC1 (Fig 1H),13.0,0.06593406593406594,0.8343,False,"DCC, 2 h wake + sleep"
+dcc_wake_sleep,Day-1 median capture time (Fig 1G),13.0,-0.0934065934065934,0.763855,False,"DCC, 2 h wake + sleep"
+dcc_wake_sleep,Ladder early learning PC1 (Fig 2D),16.0,0.17352941176470588,0.521195,False,"DCC, 2 h wake + sleep"
+dcc_wake_sleep,Ladder late learning PC1 (Fig 2G),16.0,-0.18823529411764706,0.48624,True,"DCC, 2 h wake + sleep"
+dcc_wake_sleep,ALL/TW manifold ratio r (Fig 2J),16.0,-0.35300595174137317,0.1798731644768496,True,"DCC, 2 h wake + sleep"
+alpha,Agreement with d2,18.0,0.6057791537667698,0.00889,,"Size exponent α,
+2 h wake pools"
+alpha,Prey-capture learning PC1 (Fig 1H),13.0,-0.13186813186813187,0.66988,,"Size exponent α,
+2 h wake pools"
+alpha,Day-1 median capture time (Fig 1G),13.0,0.39560439560439564,0.182695,,"Size exponent α,
+2 h wake pools"
+alpha,Ladder early learning PC1 (Fig 2D),16.0,-0.6352941176470589,0.00993,,"Size exponent α,
+2 h wake pools"
+alpha,Ladder late learning PC1 (Fig 2G),16.0,-0.22647058823529412,0.40004,,"Size exponent α,
+2 h wake pools"
+alpha,ALL/TW manifold ratio r (Fig 2J),16.0,-0.308763526977339,0.24459514482631056,,"Size exponent α,
+2 h wake pools"
+beta,Agreement with d2,18.0,0.45510835913312697,0.05984,,"Duration exponent β,
+2 h wake pools"
+beta,Prey-capture learning PC1 (Fig 1H),13.0,-0.010989010989010988,0.978455,,"Duration exponent β,
+2 h wake pools"
+beta,Day-1 median capture time (Fig 1G),13.0,0.5164835164835164,0.074355,,"Duration exponent β,
+2 h wake pools"
+beta,Ladder early learning PC1 (Fig 2D),16.0,-0.3735294117647059,0.155575,,"Duration exponent β,
+2 h wake pools"
+beta,Ladder late learning PC1 (Fig 2G),16.0,-0.4647058823529412,0.072275,,"Duration exponent β,
+2 h wake pools"
+beta,ALL/TW manifold ratio r (Fig 2J),16.0,-0.47008972871687427,0.0661456239335197,,"Duration exponent β,
+2 h wake pools"
+wake_sleep_alpha,Agreement with d2,18.0,0.6697626418988648,0.00291,,"Size exponent α,
+2 h wake + sleep"
+wake_sleep_alpha,Prey-capture learning PC1 (Fig 1H),13.0,-0.7197802197802198,0.007195,,"Size exponent α,
+2 h wake + sleep"
+wake_sleep_alpha,Day-1 median capture time (Fig 1G),13.0,0.6483516483516483,0.01914,,"Size exponent α,
+2 h wake + sleep"
+wake_sleep_alpha,Ladder early learning PC1 (Fig 2D),16.0,-0.6647058823529411,0.006325,,"Size exponent α,
+2 h wake + sleep"
+wake_sleep_alpha,Ladder late learning PC1 (Fig 2G),16.0,-0.07647058823529412,0.780235,,"Size exponent α,
+2 h wake + sleep"
+wake_sleep_alpha,ALL/TW manifold ratio r (Fig 2J),16.0,-0.0530572401985179,0.8452757669685979,,"Size exponent α,
+2 h wake + sleep"
+wake_sleep_beta,Agreement with d2,18.0,0.6346749226006192,0.00543,,"Duration exponent β,
+2 h wake + sleep"
+wake_sleep_beta,Prey-capture learning PC1 (Fig 1H),13.0,-0.6263736263736264,0.025085,,"Duration exponent β,
+2 h wake + sleep"
+wake_sleep_beta,Day-1 median capture time (Fig 1G),13.0,0.6868131868131868,0.011655,,"Duration exponent β,
+2 h wake + sleep"
+wake_sleep_beta,Ladder early learning PC1 (Fig 2D),16.0,-0.5823529411764706,0.02021,,"Duration exponent β,
+2 h wake + sleep"
+wake_sleep_beta,Ladder late learning PC1 (Fig 2G),16.0,-0.011764705882352941,0.9694,,"Duration exponent β,
+2 h wake + sleep"
+wake_sleep_beta,ALL/TW manifold ratio r (Fig 2J),16.0,-0.03203287497371121,0.9062523288004536,,"Duration exponent β,
+2 h wake + sleep"
+d2,Agreement with self (split-half ρ),18.0,0.7337461300309597,0.000785,True,"d₂ (paper: AR 10, 15 ms)"
+size_fit_decades,Agreement with self (split-half ρ),18.0,0.28792569659442724,0.24723,True,"Size power-law fit length,
+2 h wake pools"
+duration_fit_decades,Agreement with self (split-half ρ),18.0,-0.1042311661506708,0.681085,False,"Duration power-law fit length,
+2 h wake pools"
+wake_sleep_size_fit_decades,Agreement with self (split-half ρ),18.0,0.7254901960784313,0.0009,True,"Size power-law fit length,
+2 h wake + sleep"
+wake_sleep_duration_fit_decades,Agreement with self (split-half ρ),18.0,0.614352172732799,0.007955,True,"Duration power-law fit length,
+2 h wake + sleep"
+dcc_wake,Agreement with self (split-half ρ),18.0,0.6780185758513931,0.0025,True,"DCC, 2 h wake pools"
+dcc_wake_sleep,Agreement with self (split-half ρ),18.0,0.4324045407636739,0.074885,True,"DCC, 2 h wake + sleep"
+alpha,Agreement with self (split-half ρ),18.0,0.12693498452012383,0.615735,True,"Size exponent α,
+2 h wake pools"
+beta,Agreement with self (split-half ρ),18.0,0.025799793601651185,0.921325,True,"Duration exponent β,
+2 h wake pools"
+wake_sleep_alpha,Agreement with self (split-half ρ),18.0,0.7151702786377709,0.001095,True,"Size exponent α,
+2 h wake + sleep"
+wake_sleep_beta,Agreement with self (split-half ρ),18.0,0.4097007223942208,0.093165,True,"Duration exponent β,
+2 h wake + sleep"

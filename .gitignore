@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+
+# Figures, intermediate files and caches that the notebooks regenerate
+chopra_zhong_2026/**/output/
+*.pdf
+*.png
+
+# Rebuilt on every fresh run of fig2IJ_manifold.ipynb (needs the MDS results in output/, which are not tracked)
+chopra_zhong_2026/fig2_ladder/cache/streamlined/manifold_summary.*
