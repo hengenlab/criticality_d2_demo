@@ -27,6 +27,7 @@ the pieces and solves the Yule–Walker equations from it with its own two short
 | [`1_continuous_spikes/b_rnn`](1_continuous_spikes/b_rnn/rnn_d2.ipynb) | simulated: a 64-unit recurrent network (`rnn.py`) | <i>d</i><sub>2</sub> follows the network's known distance from criticality |
 | [`2_truncated_spikes_ferret`](2_truncated_spikes_ferret/ferret_d2.ipynb) | 37 min of spike times, 32 cells, ferret visual cortex during gratings | <i>d</i><sub>2</sub> from separate pieces of activity: one autocorrelation pooled across the pieces |
 | [`3_human_seeg`](3_human_seeg/human_d2.ipynb) | 6 min of raw signal (two 180 s windows) from a frontal-cortex contact in each of 10 patients | the full human pipeline: resampling, line-noise notches, artifact check, gamma envelope, Gaussian smoothing, <i>d</i><sub>2</sub>, and whether the ranking of the 20 windows holds across smoothing widths and AR orders |
+| [`3_human_seeg`](3_human_seeg/contact_selection.ipynb) | one patient's frontal-cortex contacts (21 listed, 1 h of signal from the 4 candidates) | how the contact behind <i>d</i><sub>2</sub> is chosen: one candidate per rod from the anatomy, three signal scores, the pick |
 
 ## Running
 
@@ -43,10 +44,26 @@ Open a notebook in `d2_demo/` and run all cells. Each takes from a few seconds t
 
 - `d2_core/`: <i>d</i><sub>2</sub>, the autocorrelation and AR fit behind it, and helpers for binning spikes and choosing parameters.
 - `1_continuous_spikes/a_mouse/data/`, `2_truncated_spikes_ferret/data/`: cut from the full mouse and ferret
-  recordings, which are available from the corresponding authors.
+  recordings (ferret: Ritter et al., 2017, see References), which are available from the corresponding authors.
 - `3_human_seeg/data/`: the human samples carry no dates, clock times, original file names or patient identifiers,
   and are numbered in random order; the script that made them is not public, because it would link them to patients.
 
-## Reference
+## References
 
 Chopra, Zhong et al., *Criticality predicts learning* (in revision).
+
+The <i>d</i><sub>2</sub> computed here is defined by Euclidean distance:
+
+Sooter JS, Fontenele AJ, Ly C, Barreiro AK, Shew WL. Cortex deviates from criticality during action and deep sleep: a
+temporal renormalization group approach. *bioRxiv* (2024). https://doi.org/10.1101/2024.05.29.596499
+
+The published method defines <i>d</i><sub>2</sub> with another method (Kullback–Leibler divergence):
+
+Sooter JS, Fontenele AJ, Barreiro AK, Ly C, Hengen KB, Shew WL. Defining and measuring proximity to criticality based
+on univariate time series. *Proc. Natl. Acad. Sci. USA* 123(44), e2526984123 (2026).
+https://doi.org/10.1073/pnas.2526984123
+
+The ferret recordings were collected and first published in:
+
+Ritter NJ, Anderson NM, Van Hooser SD. Visual stimulus speed does not influence the rapid emergence of direction
+selectivity in ferret visual cortex. *J. Neurosci.* 37(6), 1557–1567 (2017). https://doi.org/10.1523/JNEUROSCI.3365-16.2016
